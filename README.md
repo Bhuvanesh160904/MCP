@@ -10,6 +10,10 @@ A minimal Node.js + Python example that creates a simple HTTP weather server and
 - `client.py` - Python client for weather, `cities`, and `health`
 - `requirements.txt` - Python dependency note
 - `package.json` - project metadata and start scripts
+- `.gitignore` - files to ignore in Git
+- `LICENSE` - project license
+- `CONTRIBUTING.md` - contribution guidelines
+- `test_weather.py` - Python tests for the weather server
 
 ## Run the example
 
@@ -64,4 +68,12 @@ python client.py health
 
 ```text
 http://localhost:3000/weather?q=London
+```
+
+## Tests
+
+Run the Python tests locally:
+
+```powershell
+python test_weather.py
 ```
