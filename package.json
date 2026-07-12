@@ -1,0 +1,15 @@
+{
+  "name": "weather-server-client-example",
+  "version": "1.0.0",
+  "description": "Minimal Node.js server and client example for a weather endpoint.",
+  "main": "server.js",
+  "scripts": {
+    "start:server": "node server.js",
+    "start:client": "node client.js",
+    "client:city": "node client.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

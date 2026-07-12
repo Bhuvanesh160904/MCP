@@ -1,0 +1,2 @@
+# No external Python dependencies are required for this example.
+# The example uses only the Python standard library.
