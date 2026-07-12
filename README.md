@@ -1,11 +1,14 @@
 # Weather Server and Client Example
 
-A minimal Node.js example that creates a simple HTTP weather server and a client that requests weather data.
+A minimal Node.js + Python example that creates a simple HTTP weather server and clients that request weather data.
 
 ## Files
 
-- `server.js` - HTTP server with a `/weather` route
-- `client.js` - CLI client that requests weather data from the server
+- `server.js` - Node.js HTTP server with a `/weather` route
+- `client.js` - Node.js client that requests weather data from the server
+- `server.py` - Python HTTP server with extra endpoints
+- `client.py` - Python client for weather, `cities`, and `health`
+- `requirements.txt` - Python dependency note
 - `package.json` - project metadata and start scripts
 
 ## Run the example
@@ -38,17 +41,19 @@ node client.js "New York"
 python server.py
 ```
 
-2. Run the Python client:
+2. In another terminal, run the Python client:
 
 ```powershell
 python client.py London
 ```
 
-3. Try other cities:
+3. Try other commands:
 
 ```powershell
 python client.py Tokyo
 python client.py "New York"
+python client.py cities
+python client.py health
 ```
 
 ## Notes
